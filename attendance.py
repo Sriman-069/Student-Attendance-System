@@ -19,3 +19,4 @@ while True:
 
     elif choice == "3":
         break
+print("Total Students:", len(students))
